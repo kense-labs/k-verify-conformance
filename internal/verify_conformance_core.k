@@ -1,4 +1,4 @@
-namespace core;
+namespace verify_conformance_core;
 
 import std;
 

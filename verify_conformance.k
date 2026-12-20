@@ -1,7 +1,7 @@
 namespace verify_conformance;
 
 import std;
-import .internal.core;
+import .internal.verify_conformance_core;
 
 struct ConformanceOut {
     ok:          bool = false,
@@ -24,7 +24,7 @@ fn validate_messages(msgs: const i64[:]) -> ConformanceOut {
     }
     var st: i64 = 0;
     for i in 0..msgs.len {
-        let nxt = core::next_proto_state(st, msgs[i]);
+        let nxt = verify_conformance_core::next_proto_state(st, msgs[i]);
         if nxt < 0 {
             return ConformanceOut { ok: false, rc: 2, final_state: st, bad_index: i };
         }
