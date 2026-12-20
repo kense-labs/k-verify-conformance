@@ -1,6 +1,6 @@
 # k-verify-conformance
 
-K0875 · 协议一致性检查 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K0875 · 协议一致性检查 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 协议消息序列一致性检验器，校验握手（HELLO=1）-> 数据（DATA=2）-> 结束（CLOSE=3）状态机合法转换并拦截关闭后冗余帧。
 
@@ -11,7 +11,7 @@ K0875 · 协议一致性检查 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) ·
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import verify_conformance;`：
 
 ```sh
-k add kense-labs/k-verify-conformance --version "^0.1.0"
+k add kense-labs/k-verify-conformance --version "^0.1.1"
 k lock
 k audit
 ```
