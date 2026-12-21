@@ -10,7 +10,7 @@ struct ConformanceOut {
     bad_index:   i64  = -1,
 }
 
-fn conformance_diagnostic(rc: i64) -> const u8[:] {
+inline fn conformance_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "empty_message_sequence"; }
     if rc == 2 { return "protocol_transition_violation"; }
@@ -18,7 +18,7 @@ fn conformance_diagnostic(rc: i64) -> const u8[:] {
     return "unknown_error";
 }
 
-fn validate_messages(msgs: const i64[:]) -> ConformanceOut {
+inline fn validate_messages(msgs: const i64[:]) -> ConformanceOut {
     if msgs.len == 0 {
         return ConformanceOut { ok: false, rc: 1, .. };
     }
